@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jesse Otim portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf5,#160d0a);--ink:light-dark(#1c120e,#f6ece4);--mute:light-dark(#6b564c,#bda89c);--red:light-dark(#b83a22,#e0623f);--deep:light-dark(#7c2414,#2a1510);--sun:#ffc93c;--card:light-dark(#ffffff,#21140f);--line:light-dark(#ecdcd0,#3a2419)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:Sora,sans-serif;font-size:18px}
+nav b span{color:var(--sun)}
+nav div{display:flex;gap:18px;flex-wrap:wrap}
+nav div a{text-decoration:none;font-size:15px;opacity:.9;padding:10px 0}
+nav div a:hover{opacity:1;color:var(--sun)}
+</style>
+<nav><div class="wrap"><b>Jesse<span>.</span></b><div><a href="#work">Work</a><a href="#stack">Stack</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding-top:clamp(28px,4vw,56px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.hero .txt{padding-bottom:clamp(32px,5vw,72px)}
+.hero p.k{color:var(--sun);font-weight:600;margin:0 0 14px}
+.hero h1{font-size:clamp(38px,6vw,60px);font-weight:800}
+.hero p.l{font-size:clamp(17px,1.6vw,19px);color:#f3dcd2;max-width:34em;margin:18px 0 26px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .ctas a:first-child{background:var(--sun);color:#1c120e;border-color:var(--sun)}
+.hero svg{display:block;width:100%;height:auto}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:8px}}
+</style>
+<header class="band hero">
+<div class="wrap">
+<div class="txt">
+<p class="k">Full-stack developer · Kampala, Uganda</p>
+<h1>Otim Daniel Jesse</h1>
+<p class="l">I build web and mobile products end to end: React and Next.js frontends, Node.js and PHP backends, MySQL and Firebase data, and the CI/CD that ships them. Right now I'm the engineer on a healthcare staffing platform live in Uganda.</p>
+<div class="ctas"><a class="btn" href="#work">See my work</a><a class="btn" href="https://wa.me/256750616369">WhatsApp me</a></div>
+</div>
+<svg viewBox="0 0 600 420" role="img" aria-label="A code editor window in front of Kampala hills at sunset">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c2414"/><stop offset="1" stop-color="#e0623f"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#241713"/><stop offset="1" stop-color="#140c09"/></linearGradient>
+</defs>
+<rect width="600" height="420" fill="url(#sky)"/>
+<circle cx="470" cy="150" r="62" fill="#ffc93c"/>
+<circle cx="470" cy="150" r="86" fill="#ffc93c" opacity=".18"/>
+<path d="M0 260 C90 215 160 230 240 250 C330 200 420 205 600 240 V420 H0Z" fill="#c8502f"/>
+<path d="M0 300 C110 262 200 280 300 300 C400 260 500 268 600 290 V420 H0Z" fill="#a5381f"/>
+<g fill="#7c2414">
+<rect x="372" y="222" width="10" height="44"/><rect x="386" y="208" width="14" height="58"/><rect x="404" y="230" width="9" height="36"/><rect x="520" y="224" width="12" height="44"/><rect x="536" y="236" width="8" height="32"/>
+</g>
+<path d="M0 340 C120 312 230 326 330 342 C440 318 520 322 600 334 V420 H0Z" fill="#5a1a0e"/>
+<ellipse cx="250" cy="404" rx="210" ry="12" fill="#000" opacity=".25"/>
+<g transform="translate(46 70)">
+<rect width="410" height="300" rx="14" fill="url(#glass)"/>
+<rect width="410" height="300" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+<rect width="410" height="36" rx="14" fill="#2e1d17"/><rect y="22" width="410" height="14" fill="#2e1d17"/>
+<circle cx="22" cy="18" r="6" fill="#e0623f"/><circle cx="42" cy="18" r="6" fill="#ffc93c"/><circle cx="62" cy="18" r="6" fill="#8fbf7a"/>
+<text x="205" y="23" fill="#bda89c" font-family="Inter,sans-serif" font-size="12" text-anchor="middle">shifts.ts</text>
+<g font-family="ui-monospace,Menlo,monospace" font-size="14">
+<text x="24" y="70" fill="#e0623f">const <tspan fill="#f6ece4">shift</tspan> <tspan fill="#bda89c">=</tspan> <tspan fill="#ffc93c">await</tspan> <tspan fill="#f6ece4">api.post(</tspan></text>
+<text x="44" y="96" fill="#8fbf7a">'/shifts/dispatch'<tspan fill="#f6ece4">, {</tspan></text>
+<text x="64" y="122" fill="#f6ece4">facility<tspan fill="#bda89c">:</tspan> <tspan fill="#ffc93c">id</tspan>,</text>
+<text x="64" y="148" fill="#f6ece4">role<tspan fill="#bda89c">:</tspan> <tspan fill="#8fbf7a">'clinician'</tspan>,</text>
+<text x="64" y="174" fill="#f6ece4">urgent<tspan fill="#bda89c">:</tspan> <tspan fill="#e0623f">true</tspan></text>
+<text x="44" y="200" fill="#f6ece4">});</text>
+<text x="24" y="238" fill="#bda89c">// tests pass → deploy</text>
+<rect x="24" y="256" width="128" height="22" rx="11" fill="#8fbf7a" opacity=".2"/>
+<text x="38" y="271" fill="#8fbf7a" font-size="12">✓ build passed</text>
+</g>
+</g>
+</svg>
+</div>
+</header>
+
+<style>
+#work h2,#stack h2,#about h2{font-size:clamp(30px,4vw,44px);margin-bottom:10px}
+.sub{color:var(--mute);max-width:40em;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.card .tag{align-self:flex-start;font-size:13px;font-weight:600;color:var(--red);background:color-mix(in srgb,var(--red) 12%,transparent);padding:4px 12px;border-radius:999px}
+.card h3{font-size:22px}
+.card p{margin:0;color:var(--mute)}
+.card ul{margin:0;padding-left:18px}
+.card li{margin:3px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.chips span{font-size:13px;border:1px solid var(--line);border-radius:8px;padding:3px 9px}
+.card a.go{font-weight:600;color:var(--red);text-decoration:none;padding:6px 0}
+.card a.go:hover{text-decoration:underline}
+.card.lead{border:2px solid var(--red)}
+</style>
+<section class="band" id="work"><div class="wrap">
+<h2>Selected work</h2>
+<p class="sub">Products I've built, shipped or taken to production, and what I did on each.</p>
+<div class="grid" id="projects"></div>
+</div></section>
+
+<style>
+#stack{background:var(--red);color:#fff}
+#stack .sub{color:#ffe3d8}
+.rows{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:16px;align-items:baseline;border-top:1px solid rgba(255,255,255,.28);padding-top:14px}
+.row b{font-family:Sora,sans-serif;font-size:18px;color:var(--sun)}
+.row span{font-size:17px}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="band" id="stack"><div class="wrap">
+<h2>Stack</h2>
+<p class="sub">What I use day to day, from first commit to production.</p>
+<div class="rows" id="rows"></div>
+</div></section>
+
+<style>
+#about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+#about p{margin:0 0 14px;font-size:17px}
+.facts{display:grid;gap:12px;align-content:start}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.fact b{display:block;font-family:Sora,sans-serif;font-size:20px;color:var(--red)}
+.fact span{color:var(--mute)}
+@media(max-width:760px){#about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about"><div class="wrap">
+<div>
+<h2>About</h2>
+<p>I'm a developer from Uganda who likes owning the whole path: the screen a user taps, the API behind it, the database, and the pipeline that ships it. I work on freelance and contract projects, mostly for teams building in East Africa.</p>
+<p>I trained in software engineering at Clarke International University and hold a degree in Mass Communication from KIU, so I write clear docs and talk to non-technical teams easily. Outside code I'm a screenwriter, which comes from the same habit: structure, detail and finishing what I start.</p>
+</div>
+<div class="facts">
+<div class="fact"><b>Remote-ready</b><span>Based in Kampala (EAT, UTC+3), working with distributed teams</span></div>
+<div class="fact"><b>Web + mobile</b><span>Next.js / React on the web, React Native / Expo on phones</span></div>
+<div class="fact"><b>Ships to production</b><span>CI/CD with GitHub Actions, DigitalOcean, test-gated deploys</span></div>
+</div>
+</div></section>
+
+<style>
+#contact{background:var(--deep);color:#fff}
+#contact h2{font-size:clamp(32px,5vw,52px);margin-bottom:12px}
+#contact p{color:#f3dcd2;max-width:36em;margin:0 0 26px;font-size:17px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.links a{display:block;text-decoration:none;border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:18px 20px}
+.links a:hover{border-color:var(--sun)}
+.links small{display:block;color:var(--sun);font-weight:600;font-size:14px}
+.links span{font-size:17px;overflow-wrap:anywhere}
+footer{background:var(--deep);color:#bda89c;font-size:14px;padding:0 max(5vw,16px) 28px}
+</style>
+<section class="band" id="contact"><div class="wrap">
+<h2>Let's build something</h2>
+<p>Open to full-stack contracts and remote roles. Send me what you're building and I'll reply within a day.</p>
+<div class="links">
+<a href="https://wa.me/256750616369"><small>WhatsApp / phone</small><span>+256 750 616 369</span></a>
+<a href="mailto:jesseotim5@gmail.com"><small>Email</small><span>jesseotim5@gmail.com</span></a>
+<a href="https://github.com/JesseOtim"><small>GitHub</small><span>github.com/JesseOtim</span></a>
+</div>
+</div></section>
+<footer><div class="wrap">© 2026 Otim Daniel Jesse · Kampala, Uganda</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const projects=[
+{lead:1,tag:'In production · Engineer',name:'Healthcare staffing platform',desc:'A client platform in production in Uganda that connects clinicians with health facilities. Code and live system are private; demo available on a call.',pts:['Built and debugged the clinician PWA and facility flows: shift dispatch, approvals, notifications, role-based access','Scaffolded the React Native / Expo mobile app against the real API','Set up GitHub Actions CI/CD to DigitalOcean, with separate staging and production','Linked it with a partner medical-records system so both run as one platform'],tech:['PHP','MySQL','PWA','React Native','Expo','GitHub Actions','DigitalOcean','Resend']},
+{tag:'Deployed · AI',name:'Human rights chatbot',desc:'An AI-powered chatbot built and deployed for DanChurchAid and Witness Radio to help people get human rights information.',pts:['Conversational flows and AI integration','Deployed and used by a real NGO audience'],tech:['OpenAI','Dialogflow','JavaScript','Node.js']},
+{tag:'My own tool',name:'ScriptDoctor',desc:'A browser-based screenplay tool I built to catch continuity and formatting problems in feature scripts.',pts:['Runs fully client-side, with no account or API key','Built for my own writing, then made into a reusable tool'],tech:['Next.js','React','TypeScript']},
+{tag:'Deployment · Mobile',name:'Laundrify',desc:'A laundry-service app with a mobile client and backend, built for a client.',pts:['Server deployment on DigitalOcean','Play Store and App Store release preparation'],tech:['React Native','Node.js','DigitalOcean']}
+];
+document.getElementById('projects').innerHTML=projects.map(p=>`<article class="card${p.lead?' lead':''}"><span class="tag">${esc(p.tag)}</span><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><ul>${p.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${p.url?`<a class="go" href="${esc(p.url)}">Visit ${esc(p.link)} →</a>`:''}<div class="chips">${p.tech.map(t=>`<span>${esc(t)}</span>`).join('')}</div></article>`).join('');
+const stack=[['Frontend','React, Next.js, Vue, TypeScript, Tailwind'],['Backend','Node.js, PHP, REST APIs'],['Data','MySQL, Firebase'],['Mobile','React Native, Expo, PWAs'],['AI','OpenAI API, Dialogflow'],['DevOps','Git, GitHub Actions, DigitalOcean, Linux servers']];
+document.getElementById('rows').innerHTML=stack.map(([k,v])=>`<div class="row"><b>${esc(k)}</b><span>${esc(v)}</span></div>`).join('');
+}
+</script>
+</body>
+</html>
